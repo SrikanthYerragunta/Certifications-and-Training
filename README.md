@@ -1,6 +1,12 @@
 # Certifications and Training
 
-Course completions and accreditations held by SrikanthBabu Yerragunta, with SAP S/4HANA Sourcing and Procurement as the current focus. All certificates are in one PDF: [Srikanth_Certifications_Consolidated.pdf](Srikanth_Certifications_Consolidated.pdf) (contents page first).
+Certifications and course completions held by SrikanthBabu Yerragunta, with SAP S/4HANA Sourcing and Procurement as the current focus. All certificates are in one PDF: [Srikanth_Certifications_Consolidated.pdf](Srikanth_Certifications_Consolidated.pdf) (contents page first).
+
+## SAP Certification
+
+| Certification | Code | Issued | Valid until | Verify |
+|---|---|---|---|---|
+| SAP Certified: SAP S/4HANA Cloud Private Edition, Sourcing and Procurement | C_TS452 | Dec 2026 | Dec 2027 | [Credly](https://www.credly.com/badges/de65fa07-c117-4045-88b5-159bf8975674) |
 
 ## SAP Learning
 
@@ -10,8 +16,6 @@ Course completions and accreditations held by SrikanthBabu Yerragunta, with SAP 
 | Inventory Management and Physical Inventory in SAP S/4HANA | Beginner, course completion | Jan 2026 |
 | Purchasing in SAP S/4HANA | Beginner, course completion | Feb 2026 |
 | SAP Ariba Procurement Overview | Beginner, course completion | Jul 2026 |
-
-Next step: SAP Certified Associate, S/4HANA Sourcing and Procurement (C_TS452), exam planned for Feb 2027.
 
 ## AWS
 
@@ -43,6 +47,4 @@ Next step: SAP Certified Associate, S/4HANA Sourcing and Procurement (C_TS452), 
 
 ## Related
 
-SAP S/4HANA MM project portfolio: [github.com/SrikanthYerragunta](https://github.com/SrikanthYerragunta)
-
-Employment references and education certificates are available on request.
+SAP S/4HANA MM project portfolio: [SAP-S4HANA-MM-Portfolio](https://github.com/SrikanthYerragunta/SAP-S4HANA-MM-Portfolio)
